@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220"><meta name="description" content="Daily Text Toolkit: private word counter, text cleaner, case converter and JSON formatter.">
+<title>Daily Text Toolkit (DTT) — Free Offline Text Tools</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./style.css">
+<script src="./logic.js" defer></script><script src="./app.js" defer></script></head>
+<body><div class="shell">
+<header><div class="brand"><span class="mark" aria-label="DTT logo">DTT</span><span>Daily Text <strong>Toolkit</strong></span></div><span class="pill">Private · No account</span></header>
+<main><section class="hero"><p class="eyebrow">EVERYDAY PRODUCTIVITY</p><h1>Make messy text <em>useful.</em></h1><p>Count, clean, transform and format text in seconds. Everything runs on your device.</p></section>
+<section class="workspace" aria-label="Text editor">
+<div class="toolbar"><label for="editor">Your workspace</label><div class="toolbar-right"><span id="saveState" class="muted">Local draft</span><button id="clear" class="ghost" type="button">Clear</button></div></div>
+<textarea id="editor" spellcheck="false" placeholder="Paste text, a list of names, or JSON here..." aria-describedby="privacy"></textarea>
+<div class="metrics" aria-live="polite"><div><b id="words">0</b><span>Words</span></div><div><b id="chars">0</b><span>Characters</span></div><div><b id="lines">0</b><span>Lines</span></div><div><b id="reading">0 sec</b><span>Reading time</span></div></div>
+<div class="section-head"><h2>Quick tools</h2><span class="muted">Changes apply to your text above</span></div>
+<div class="tools"><button data-action="upper">UPPERCASE</button><button data-action="lower">lowercase</button><button data-action="title">Title Case</button><button data-action="trim">Trim each line</button><button data-action="dedupe">Remove duplicate lines</button><button data-action="sort">Sort lines A–Z</button><button data-action="json">Format JSON</button><button data-action="minify">Minify JSON</button><button data-action="spaces">Remove extra spaces</button></div>
+<div class="bottom"><button id="undo" class="ghost" disabled>↶ Undo</button><div class="bottom-right"><button id="copy" class="secondary">Copy text</button><button id="download" class="primary">↓ Download .txt</button></div></div>
+<p id="status" role="status" aria-live="polite"></p></section>
+<section class="info"><div><h2>Private by design</h2><p id="privacy">Text is processed in your browser. No analytics, uploads or external APIs. Drafts are stored locally on this device.</p></div><div><h2>Offline friendly</h2><p>Once opened over HTTPS, the toolkit can work offline after its files are cached.</p></div></section></main>
+<footer>Daily Text Toolkit · DTT · Open source · MIT license</footer></div></body></html>
